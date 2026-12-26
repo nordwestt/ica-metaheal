@@ -1,0 +1,18 @@
+/* One accent for everything Metaheal does; the rest follows the host theme. */
+:root { --mh: #0b7d63; --mh-fg: #fff; --mh-soft: rgb(11 125 99 / .12); --mh-track: #cfe3dd; }
+:root[data-ica-theme="dark"] { --mh: #4fc9a8; --mh-fg: #06221b; --mh-soft: rgb(79 201 168 / .16); --mh-track: #2b4640; }
+
+/* ICA's dock floats over the bottom of the frame: keep anything important above it. */
+:root { --dock: 104px; }
+/* Cards fly off sideways. */
+html, body { overflow-x: clip; }
+.ica-page.mh { max-width: 1120px; padding-bottom: calc(var(--dock) + 70px); }
+.ica-btn.heal { background: var(--mh); color: var(--mh-fg); border-color: transparent; }
+.ica-btn:focus-visible, .link:focus-visible { outline: 2px solid var(--mh); outline-offset: 2px; }
+.ica-input:focus { outline-color: var(--mh); }
+.link { border: 0; background: none; color: var(--ica-muted); font: inherit; font-weight: 600; cursor: pointer; padding: 4px 0; border-radius: 4px; }
+.link:hover { color: var(--mh); }
+.grow { flex: 1; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+kbd { font: inherit; font-size: .75em; font-weight: 700; padding: 0 6px; border-radius: 5px; border: 1px solid currentColor; opacity: .65; }
+@media (hover: none) { kbd { display: none; } }

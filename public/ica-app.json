@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/immich-community-apps/ica/main/packages/manifest/ica-app.schema.json",
+  "id": "ica-metaheal",
+  "name": "Metaheal",
+  "version": "1.0.0",
+  "description": "Finds photos and videos with a missing place, a wrong date or no caption, works out the answer from the rest of your library, and lets you fix them with one tap.",
+  "author": "Immich Community Apps",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "entry": "index.html",
+  "engines": { "ica": "^1.0.0", "immich": ">=3.0.0 <5.0.0" },
+  "permissions": {
+    "immich": ["asset.read", "asset.view", "asset.update", "album.read"]
+  },
+  "navigation": [
+    { "label": "Checkup", "path": "/" },
+    { "label": "Quick round", "path": "/round" },
+    { "label": "Places", "path": "/heal/location" },
+    { "label": "Dates", "path": "/heal/date" },
+    { "label": "Captions", "path": "/heal/caption" },
+    { "label": "History", "path": "/history" }
+  ],
+  "settings": [
+    { "key": "chat", "type": "boolean", "label": "Ask for the place of chat app photos", "description": "Photos from WhatsApp, Signal and similar never have a place, and someone else may have taken them.", "default": true },
+    { "key": "screenshots", "type": "boolean", "label": "Ask for the place of screenshots", "default": false },
+    { "key": "captions", "type": "boolean", "label": "Suggest captions for favorites", "default": true },
+    { "key": "confetti", "type": "boolean", "label": "Celebrate with confetti", "default": true }
+  ]
+}
