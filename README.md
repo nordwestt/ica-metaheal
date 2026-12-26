@@ -49,14 +49,13 @@ pnpm run pack  # → ica-app.zip, upload in ICA → App Store → Upload .zip
 
 `pnpm mock` needs the [ICA repository](https://github.com/nordwestt/immich-community-apps) checked out next to this one.
 
-> **Until `@immich-community-apps/sdk` 1.3.0 is on npm**, `pnpm-workspace.yaml` links the SDK from that same checkout (build it first). Afterwards, delete the `overrides` block and run `pnpm install`. The release workflow can't build before that.
-
 | Path | What |
 |---|---|
 | `src/lib/heal.ts` | All detection, suggestions and grouping. Pure functions, tested in `heal.test.ts` |
+| `src/lib/deck.ts` | Rounds: merging groups into cards, card order, quick picks. Tested in `deck.test.ts` |
 | `src/lib/library.svelte.ts` | Library scan, dismissed photos |
 | `src/lib/fixes.svelte.ts` | Undo window, saving, history |
-| `src/routes/` | Checkup (`Home`), one-by-one (`Heal`), bulk (`Review`), `History` |
+| `src/routes/` | Checkup (`Home`), cards and rounds (`Heal`), bulk (`Review`), `History` |
 
 ## Release
 

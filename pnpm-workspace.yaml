@@ -1,6 +1,3 @@
 minimumReleaseAgeExclude:
   # Our own SDK: new releases are usable right away.
   - '@immich-community-apps/*'
-# TEMPORARY: SDK 1.3.0 isn't on npm yet. Once it is, delete this override and run `pnpm install`.
-overrides:
-  '@immich-community-apps/sdk': link:../immich-community-apps/packages/sdk
